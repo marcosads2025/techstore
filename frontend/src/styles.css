@@ -1,0 +1,31 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --azul: #0f2a5c; --azul-2: #16407f; --amarelo: #ffb020; --fundo: #f4f6fb;
+  --texto: #1c2434; --cinza: #64708a; --borda: #dde3ef; --verde: #12805c; --vermelho: #c0392b;
+}
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--fundo); color: var(--texto); }
+a { color: var(--azul-2); text-decoration: none; }
+.container { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; cursor: pointer;
+  padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; transition: filter .15s; }
+.btn:hover { filter: brightness(1.08); }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+.btn-primario { background: var(--amarelo); color: #231a00; }
+.btn-azul { background: var(--azul); color: #fff; }
+.btn-claro { background: #fff; color: var(--azul); border: 1px solid var(--borda); }
+.btn-perigo { background: #fff; color: var(--vermelho); border: 1px solid #f0c9c4; }
+.campo { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.campo label { font-size: 13px; font-weight: 600; color: var(--cinza); }
+.campo input, .campo select, .campo textarea {
+  padding: 11px 12px; border: 1px solid var(--borda); border-radius: 10px; font-size: 15px; background: #fff; width: 100%; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: 2px solid var(--azul-2); border-color: transparent; }
+.cartão { background: #fff; border: 1px solid var(--borda); border-radius: 16px; padding: 22px; }
+.erro { background: #fdecea; color: var(--vermelho); border: 1px solid #f5c6c0; padding: 12px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 14px; }
+.sucesso { background: #e6f4ee; color: var(--verde); border: 1px solid #bfe3d3; padding: 12px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 14px; }
+.preco { color: var(--azul); font-weight: 800; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.tabela { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabela th, .tabela td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--borda); }
+.tabela th { color: var(--cinza); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.vazio { text-align: center; color: var(--cinza); padding: 48px 16px; }
+@media (max-width: 720px) { .tabela { font-size: 13px; } }
