@@ -1,0 +1,9 @@
+# Perfil de producao/Docker: PostgreSQL (variaveis definidas no docker-compose).
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/techstore}
+    username: ${DB_USERNAME:techstore}
+    password: ${DB_PASSWORD:techstore}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: false
